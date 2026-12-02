@@ -444,7 +444,7 @@ GameObject:
   - component: {fileID: 876223435}
   - component: {fileID: 876223434}
   m_Layer: 0
-  m_Name: Terrain
+  m_Name: Terrain 2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -538,7 +538,7 @@ GameObject:
   - component: {fileID: 1334977794}
   - component: {fileID: 1334977793}
   m_Layer: 0
-  m_Name: Terrain_(-600.00, -100.00, 0.00)
+  m_Name: Terrain 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -649,8 +649,8 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 876223436}
   - {fileID: 1334977795}
+  - {fileID: 876223436}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1660057539 &9223372036854775807
